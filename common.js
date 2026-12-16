@@ -672,7 +672,7 @@
   const t0 = performance.now();
   let loader = null;
   // 처음 방문에도 로고가 바로 보이도록 지금 쓰는 로고를 기본값으로 박아 둔다. CMS에서 로고를 바꾸면 데이터를 읽은 뒤 자동으로 바뀌고, 이 값도 새 주소로 고쳐 두면 처음 방문부터 새 로고가 보인다.
-  const DEFAULT_LOGO = 'img:https://pkucszwwnwpzvzqczmhh.supabase.co/storage/v1/object/public/ourfamilymeta-media/2026-11/mw0ba3m2gct8-file-1.png';
+  const DEFAULT_LOGO = 'img:https://pub-a44f1a3a7b2d450f859b8149f6276d49.r2.dev/2026-11/mw0ba3m2gct8-file-1.png';
   let c = DEFAULT_LOGO; try { c = localStorage.getItem('ft.logo') || sessionStorage.getItem('ft.logo') || DEFAULT_LOGO; } catch {}
   let firstPage = true; try { firstPage = !sessionStorage.getItem('ft.seen'); sessionStorage.setItem('ft.seen', '1'); } catch {}   // 로딩 화면은 탭을 연 뒤 첫 페이지에서만 (메뉴를 옮길 때마다 뜨지 않게)
   const bar = h('i');
